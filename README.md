@@ -1,4 +1,4 @@
-## Structural and Functional COnnectomes: Diffusion MRI and Resting-State fMRI - Project 3
+## Structural and Functional Connectomes: Diffusion MRI and Resting-State fMRI - Project 3
 
 NeuroImaging Course 2025/2026
 
