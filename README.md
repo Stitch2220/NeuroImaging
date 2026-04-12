@@ -15,7 +15,7 @@
 
 ## Abstract
 
-This project investigates the relationship between structural and functional brain connectivity in the context of brain tumour pathology. Using data from the OpenNeuro ds001226 dataset, we compared a healthy control (sub-CON07) with an oligodendroglioma (type II) patient (sub-PAT28). Structural connectomes were derived from diffusion MRI through fibre orientation estimation and tractography, while functional connectomes were constructed from resting-state fMRI after standard preprocessing and nuisance regression. Both modalities were parcellated using the Schaefer 100 atlas. Structure–function coupling was quantified using similarity measures, such as Spearman correlation, p-value, and cosine similarity, to assess the correspondence between modalities, alongside additional structural measures including edge weight and fractional anisotropy. Our results suggest (...........). These findings highlight the impact of brain tumours on large-scale brain networks and demonstrate the value of multimodal neuroimaging for understanding pathological connectivity changes.
+This project investigates the relationship between structural and functional brain connectivity in the context of brain tumour pathology. Using data from the OpenNeuro ds001226 dataset, we compared a healthy control (sub-CON07) with an oligodendroglioma II patient (sub-PAT28). Structural connectomes were derived from diffusion MRI through fibre orientation estimation and tractography, while functional connectomes were constructed from resting-state fMRI after standard preprocessing and nuisance regression. Both modalities were parcellated using the Schaefer 100 atlas. Structure–function coupling was quantified using similarity measures, such as Spearman correlation and cosine similarity, to assess the correspondence between modalities, alongside additional structural measures including edge weight and fractional anisotropy. Our results suggest that tumour presence disrupts structural and functional connectivity, altering global network organisation. These findings highlight the impact of brain tumours on large-scale brain networks and demonstrate the value of multimodal neuroimaging for understanding pathological connectivity changes.
 
 ---
 
@@ -36,7 +36,7 @@ This project investigates the relationship between structural and functional bra
 
 ### Dataset
 - **OpenNeuro ds001226**  
-  Hannelore Aerts and Daniele Marinazzo (2018). BTC_preop. OpenNeuro. [Dataset]
+  Hannelore Aerts and Daniele Marinazzo (2018). BTC_preop. OpenNeuro. [Dataset] doi: null
 
 ---
 
